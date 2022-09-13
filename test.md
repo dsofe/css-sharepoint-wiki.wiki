@@ -7,7 +7,9 @@
  <h2>Sect 1.1</h2>
  <p>Space is not the only void</p>
 </hgroup>
-
+<br>
+<hr>
+<br>
 <hgroup>
  <h1>Sect 2</h1>
  <p>Space is not the only void</p>
