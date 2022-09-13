@@ -1,10 +1,15 @@
 <hgroup>
- <h1>The reality dysfunction</h1>
+ <h1>Sect 1</h1>
  <p>Space is not the only void</p>
 </hgroup>
 
 <hgroup>
- <h2>The reality dysfunction</h2>
+ <h2>Sect 1.1</h2>
+ <p>Space is not the only void</p>
+</hgroup>
+
+<hgroup>
+ <h1>Sect 2</h1>
  <p>Space is not the only void</p>
 </hgroup>
 
@@ -130,3 +135,8 @@
          <span class="fontSizeMedium"><strong>8. Could OFE still acquire a relational EFIN?</strong><br/>This is still uncertain and would require further inquiry, both into what a relational EFIN would permit us to access and whether we could request one given we meet the necessary criteria.</span><br/><br/><span class="fontSizeMedium"><strong>9. Is there another way for OFE to get individual-level filer data (without PII)?</strong><br/>This is also unknown. A couple lingering questions are whether the sites could give us deidentified individual-level filer data; and if so, what that request and collaboration would entail.</span>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p>
       <p style="text-align: left;">
          <br/>(date posted: 09/11/22)&#160; &#160; &#160; &#160; &#160; &#160; &#160; &#160; &#160; &#160;&#160;<br/>&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;&#160;</p> </details> 
+
+<hgroup>
+ <h1>Sect 3</h1>
+ <p>Space is not the only void</p>
+</hgroup>
