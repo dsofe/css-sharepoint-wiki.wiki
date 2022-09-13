@@ -1,4 +1,14 @@
-   <details> 
+<hgroup>
+ <h1>The reality dysfunction</h1>
+ <p>Space is not the only void</p>
+</hgroup>
+
+<hgroup>
+ <h2>The reality dysfunction</h2>
+ <p>Space is not the only void</p>
+</hgroup>
+
+<details> 
       <summary> 
          <span style="text-decoration: underline; font-size: 16px;"> 
             <span class="fontColorNeutralPrimary" style="font-size: 16px;">F.A.Q: What can OFE do for tax season 2023?</span></span></summary><br/>​​​​​​​​​​​<span style="font-size: 14px;"><em>Given the Research team’s interest in analyzing individual-level filer data</em>…</span><br/><br/><strong>1. Can we access individual-level filer data using a relational EFIN?</strong><br/><span class="fontSizeMedium">This is unknown, as we have not yet connected with a municipal agency matching our situation that has a relational EFIN. However, a peer program in San Francisco (United Way Bay Area) has described to us its experience operating under the Multi-Site Admin ERO (“Electronic Return Originator”) permissions.</span><br/><br/><strong>2. What can OFE do with a Multi-Site Admin ERO capability?</strong><br/><span class="fontSizeMedium">Based on the conversation with our San Francisco counterpart, the Multi-Site Admin ERO setting would give us—specifically one staff member from the Asset Building team—limited access to “configuration functions” in the TaxSlayer database, allowing us:​​​​​​​</span>
