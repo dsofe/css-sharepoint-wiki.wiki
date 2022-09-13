@@ -1,7 +1,7 @@
 Welcome to the css-sharepoint-wiki wiki!
 
 <head>
-<link rel="stylesheet" href="https://dsofe.github.io/css-sharepoint-wiki/styles.css">
+<link rel="stylesheet" type="text/css" href="https://dsofe.github.io/css-sharepoint-wiki/styles.css">
 </head>
 
 <p>Salamanders are a group of amphibians with a lizard-like appearance, including short legs and a tail in both larval and adult forms.</p>
